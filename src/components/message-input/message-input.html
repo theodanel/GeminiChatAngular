@@ -1,0 +1,16 @@
+<form (ngSubmit)="onFormSubmit()" class="input-area">
+
+  <textarea
+    [(ngModel)]="messageText"
+    name="messageText"
+    (keydown)="onKeyDown($event)"
+    placeholder="Ecrire un message">
+  </textarea>
+
+  <button
+    type="submit"
+    [disabled]="messageText.trim() === ''">
+    Envoyer le message
+  </button>
+
+</form>

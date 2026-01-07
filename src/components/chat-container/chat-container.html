@@ -1,0 +1,16 @@
+<div class="chat-wrapper">
+  <h2>Gemini Chat</h2>
+
+  <app-message-list
+    [messages]="messages"
+    [isLoading]="isLoading">
+  </app-message-list>
+
+  <app-message-input
+    (sendMessage)="onSendMessage($event)">
+  </app-message-input>
+
+  <p *ngIf="errorMessage" style="color: red;">
+    {{ errorMessage }}
+  </p>
+</div>

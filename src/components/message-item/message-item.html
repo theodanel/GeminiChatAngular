@@ -1,0 +1,4 @@
+<div class="message-bubble" [ngClass]="message().role === 'user' ? 'user-msg' : 'assistant-msg'">
+  <div class="text">{{ message().text }}</div>
+  <span class="timestamp">{{ message().timestamp | date:'HH:mm' }}</span>
+</div>

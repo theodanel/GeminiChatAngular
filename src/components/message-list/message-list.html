@@ -1,0 +1,11 @@
+<div style="min-height: 50px; background: #f9f9f9; padding: 10px; margin-bottom: 20px;">
+  @for (msg of messages(); track msg.id) {
+    <app-message-item [message]="msg"></app-message-item>
+  } @if (messages().length === 0) {
+    <p style="color: #666;">Aucun message, commencez une conversation !</p>
+  }
+
+  @if (isLoading()) {
+    <p style="font-weight: bold; color: blue;">En attente de la réponse de Gemini</p>
+  }
+</div>
